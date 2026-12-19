@@ -1,0 +1,1562 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+/* BEAUTY BY THANDO - HOMEPAGE */
+
+/* Hero section */
+.hero {
+    background-color: #f8e5e8;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #a65f70;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: #4a3035;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero-description {
+    color: #715c60;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn-book {
+    display: inline-block;
+    background-color: #b76e79;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-book:hover {
+    background-color: #92515e;
+    color: white;
+}
+
+/* Services section */
+.services-section {
+    padding: 80px 30px;
+    text-align: center;
+    background-color: #fffafa;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #4a3035;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #715c60;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background-color: white;
+    border: 1px solid #f0dadd;
+    border-radius: 12px;
+    padding: 35px 25px;
+    box-shadow: 0 4px 12px rgba(74, 48, 53, 0.05);
+}
+
+.service-card h3 {
+    color: #a65f70;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #715c60;
+    line-height: 1.7;
+    min-height: 55px;
+}
+
+.service-card a {
+    color: #a65f70;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Booking section */
+.booking-section {
+    background-color: #f8e5e8;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.booking-section h2 {
+    color: #4a3035;
+    font-size: 32px;
+}
+
+.booking-section p {
+    color: #715c60;
+    margin-bottom: 25px;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .services-section {
+        padding: 55px 20px;
+    }
+}
+
+/* BEAUTY BY THANDO NAVIGATION */
+
+.navbar {
+    padding: 18px 0;
+    border-bottom: 1px solid #f0dadd;
+}
+
+.navbar-brand {
+    color: #a65f70 !important;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    color: #715c60 !important;
+    font-weight: 500;
+    margin-left: 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #b76e79 !important;
+}
+
+
+/* SERVICE CARD IMAGES */
+
+.service-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service-image {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #a65f70;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    flex-grow: 1;
+}
+
+.service-button {
+    background-color: #b76e79;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 24px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.service-button:hover {
+    background-color: #92515e;
+}
+
+/* SERVICE DETAILS POPUP */
+
+.service-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    background-color: rgba(40, 20, 25, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.service-modal[hidden] {
+    display: none;
+}
+
+.service-modal-content {
+    position: relative;
+    background-color: #fffafa;
+    width: 100%;
+    max-width: 850px;
+    border-radius: 18px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.service-modal-content > img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+}
+
+.modal-details {
+    padding: 35px;
+}
+
+.modal-details h2 {
+    color: #a65f70;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.modal-details > p {
+    color: #715c60;
+    line-height: 1.8;
+}
+
+.modal-info {
+    margin-top: 25px;
+    border-top: 1px solid #f0dadd;
+}
+
+.modal-info div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0dadd;
+}
+
+.modal-info span {
+    color: #715c60;
+}
+
+.modal-info strong {
+    color: #a65f70;
+    text-align: right;
+}
+
+.booking-note {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    font-size: 26px;
+    color: #92515e;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* MOBILE POPUP */
+
+@media (max-width: 650px) {
+    .service-modal-content {
+        grid-template-columns: 1fr;
+    }
+
+    .service-modal-content > img {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    .modal-details {
+        padding: 25px;
+    }
+}
+
+
+
+/* =================================
+   BEAUTY BY THANDO - BOOKING PAGE
+================================= */
+
+.booking-page {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.booking-page .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.booking-page .section-subtitle {
+    color: #b76e79;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.booking-page .section-heading h1 {
+    color: #50363b;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.booking-page .section-heading p {
+    color: #806c70;
+}
+
+/* Main booking layout */
+
+.appointment-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* Calendar and time panel */
+
+.appointment-panel,
+.booking-summary {
+    background: #fffafa;
+    border: 1px solid #f0dfe2;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(100, 55, 65, 0.06);
+}
+
+.appointment-panel h2,
+.booking-summary h2 {
+    color: #50363b;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.calendar-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.date-selection h3,
+.time-selection h3 {
+    color: #67474e;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.date-selection input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e5cbd0;
+    border-radius: 8px;
+    background: white;
+    color: #50363b;
+    font-size: 15px;
+}
+
+#timeMessage {
+    color: #806c70;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Available appointment times */
+
+.available-times {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.available-times button {
+    padding: 13px 8px;
+    border: 1px solid #dfb8c0;
+    border-radius: 8px;
+    background: white;
+    color: #70464f;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.available-times button:hover {
+    background: #f8e6e9;
+    border-color: #b76e79;
+}
+
+.available-times button.selected {
+    background: #b76e79;
+    border-color: #b76e79;
+    color: white;
+}
+
+/* Booking summary */
+
+.booking-summary {
+    position: sticky;
+    top: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0dfe2;
+    color: #806c70;
+    font-size: 14px;
+}
+
+.summary-item strong {
+    color: #50363b;
+    text-align: right;
+}
+
+.booking-summary hr {
+    border: none;
+    border-top: 1px solid #e8d4d8;
+    margin: 15px 0;
+}
+
+/* Continue button */
+
+#continueBooking {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #b76e79;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#continueBooking:hover:not(:disabled) {
+    background: #98545f;
+}
+
+#continueBooking:disabled {
+    background: #d9bfc4;
+    cursor: not-allowed;
+}
+
+.summary-note {
+    color: #806c70;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 800px) {
+    .appointment-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar-section {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-summary {
+        position: static;
+    }
+
+    .booking-page .section-heading h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .appointment-panel,
+    .booking-summary {
+        padding: 20px;
+    }
+
+    .available-times {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* Personal details */
+
+.personal-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+    .personal-details-grid label {
+        display: block;
+        color: #67474e;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .personal-details-grid input {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #e5cbd0;
+        border-radius: 8px;
+        background: white;
+    }
+
+.appointment-panel hr {
+    border: none;
+    border-top: 1px solid #f0dfe2;
+    margin: 30px 0;
+}
+
+.payment-contact {
+    background: #fbedef;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+    .payment-contact p {
+        color: #67474e;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .payment-contact a {
+        color: #a65f70;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+        .payment-contact a:hover {
+            text-decoration: underline;
+        }
+
+/* Booking confirmation popup */
+
+.booking-modal[hidden] {
+    display: none !important;
+}
+
+.booking-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(45, 25, 30, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.booking-modal-content {
+    background: #fffafa;
+    max-width: 450px;
+    width: 100%;
+    padding: 35px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+    .booking-modal-content h2 {
+        color: #67474e;
+        margin: 15px 0;
+    }
+
+    .booking-modal-content p {
+        color: #806c70;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+.success-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #e5f3e8;
+    color: #388653;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.pending-status {
+    background: #fbedef;
+    color: #98545f;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+#closeBookingModal {
+    width: 100%;
+    padding: 13px;
+    background: #b76e79;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .personal-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-modal-content {
+        padding: 25px;
+    }
+}
+
+
+/* BEAUTY BY THANDO HOMEPAGE */
+
+:root {
+    --bt-cream: #F5F0E9;
+    --bt-beige: #DED0C0;
+    --bt-taupe: #AA927E;
+    --bt-brown: #654B3D;
+    --bt-dark: #302722;
+}
+
+/* HERO */
+
+.bt-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 520px;
+    background: var(--bt-cream);
+    align-items: center;
+}
+
+.bt-hero-content {
+    padding: 65px;
+}
+
+.bt-eyebrow {
+    color: var(--bt-taupe);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.bt-hero h1 {
+    font-family: Georgia, serif;
+    color: var(--bt-dark);
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.bt-hero-content > p:not(.bt-eyebrow) {
+    color: var(--bt-brown);
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.bt-hero-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    display: block;
+}
+
+.bt-main-button {
+    display: inline-block;
+    background: var(--bt-dark);
+    color: white;
+    padding: 15px 27px;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.bt-main-button:hover {
+    background: var(--bt-brown);
+    color: white;
+}
+
+/* INTRODUCTION */
+
+.bt-intro {
+    text-align: center;
+    padding: 85px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.bt-intro h2,
+.bt-section-heading h2,
+.bt-booking-banner h2 {
+    font-family: Georgia, serif;
+    color: var(--bt-dark);
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.bt-intro > p:last-child {
+    color: var(--bt-brown);
+    line-height: 1.9;
+}
+
+/* SERVICE SECTIONS */
+
+.bt-service-section {
+    padding: 75px 6%;
+    background: var(--bt-cream);
+}
+
+.bt-brow-section {
+    background: #FFFFFF;
+}
+
+.bt-section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.bt-section-heading > p:last-child {
+    color: var(--bt-brown);
+}
+
+.bt-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.bt-service-card {
+    background: white;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(48, 39, 34, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.bt-service-card:hover {
+    transform: translateY(-5px);
+}
+
+.bt-service-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.bt-card-details {
+    padding: 24px;
+}
+
+.bt-card-details h3 {
+    color: var(--bt-dark);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.bt-card-details p {
+    color: #76665B;
+    min-height: 48px;
+    line-height: 1.6;
+}
+
+.bt-card-details strong {
+    display: block;
+    color: var(--bt-brown);
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.bt-card-details button,
+.service-button {
+    width: 100%;
+    padding: 13px;
+    background: var(--bt-dark);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bt-card-details button:hover,
+.service-button:hover {
+    background: var(--bt-taupe);
+}
+
+/* BOOKING BANNER */
+
+.bt-booking-banner {
+    background: var(--bt-dark);
+    text-align: center;
+    padding: 85px 20px;
+    color: white;
+}
+
+.bt-booking-banner h2 {
+    color: white;
+}
+
+.bt-booking-banner > p:not(.bt-eyebrow) {
+    color: var(--bt-beige);
+}
+
+.bt-booking-banner .bt-main-button {
+    background: var(--bt-beige);
+    color: var(--bt-dark);
+}
+
+/* SERVICE POPUP */
+
+.service-modal[hidden] {
+    display: none !important;
+}
+
+.service-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(30, 24, 20, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+.service-modal-content {
+    background: var(--bt-cream);
+    width: 100%;
+    max-width: 850px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.service-modal-content > img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+}
+
+.modal-details {
+    padding: 40px 30px;
+}
+
+.modal-details h2 {
+    color: var(--bt-dark);
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.modal-details > p {
+    color: var(--bt-brown);
+    line-height: 1.7;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: white;
+    color: var(--bt-dark);
+    border: none;
+    font-size: 28px;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.modal-info {
+    margin: 25px 0;
+}
+
+.modal-info div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--bt-beige);
+}
+
+.modal-info span {
+    color: var(--bt-brown);
+    font-size: 13px;
+}
+
+.modal-info strong {
+    color: var(--bt-dark);
+    text-align: right;
+}
+
+.booking-note {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .bt-service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bt-hero-content {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .bt-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .bt-hero-image {
+        order: -1;
+    }
+
+    .bt-hero-image img {
+        height: 300px;
+    }
+
+    .bt-hero-content {
+        padding: 35px 25px 45px;
+    }
+
+    .bt-service-section {
+        padding: 55px 18px;
+    }
+
+    .bt-service-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .bt-service-card img {
+        height: 260px;
+    }
+
+    .service-modal-content {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .service-modal-content > img {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .modal-details {
+        padding: 25px;
+    }
+
+    .modal-details h2 {
+        font-size: 25px;
+    }
+
+    .bt-intro h2,
+    .bt-section-heading h2,
+    .bt-booking-banner h2 {
+        font-size: 30px;
+    }
+}
+
+/* BEAUTY BY THANDO - MAIN NAVIGATION */
+
+.bt-navbar {
+    background-color: #F5F0E9;
+    padding: 18px 0;
+    border-bottom: 1px solid #DED0C0;
+}
+
+.bt-brand {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.bt-brand-name {
+    color: #302722;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.bt-brand-subtitle {
+    color: #AA927E;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.bt-navbar .nav-link {
+    color: #654B3D;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 12px 15px !important;
+    transition: color 0.3s ease;
+}
+
+.bt-navbar .nav-link:hover {
+    color: #AA927E;
+}
+
+.bt-navbar .bt-nav-button {
+    background-color: #302722;
+    color: #FFFFFF;
+    padding: 13px 22px !important;
+    border-radius: 3px;
+}
+
+.bt-navbar .bt-nav-button:hover {
+    background-color: #654B3D;
+    color: #FFFFFF;
+}
+
+/* FOOTER */
+
+.bt-footer {
+    background-color: #302722;
+    color: #DED0C0;
+    text-align: center;
+    padding: 55px 20px 20px;
+}
+
+.bt-footer h3 {
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    font-size: 22px;
+}
+
+.bt-footer > .container > p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.bt-footer-bottom {
+    border-top: 1px solid #654B3D;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+@media (max-width: 991px) {
+    .bt-navbar .navbar-nav {
+        align-items: stretch !important;
+        padding-top: 15px;
+    }
+
+    .bt-navbar .bt-nav-button {
+        display: inline-block;
+        text-align: center;
+        margin-top: 8px;
+    }
+}
+
+
+/* TEXT-ONLY HERO SECTION */
+.bt-hero-text-only {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 420px;
+    padding: 80px 20px;
+}
+
+.bt-hero-text-only .bt-hero-content {
+    max-width: 750px;
+    width: 100%;
+}
+
+/* =========================================
+   BEAUTY BY THANDO - NEW BOOKING PAGE
+========================================= */
+
+.bt-new-booking {
+    background: #F5F0E9;
+    color: #302722;
+    padding: 60px 6%;
+    min-height: 100vh;
+}
+
+.bt-booking-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.bt-booking-intro h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    color: #654B3D;
+    margin: 12px 0;
+}
+
+.bt-booking-intro p {
+    line-height: 1.8;
+    color: #75665C;
+}
+
+.bt-booking-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.8fr);
+    gap: 30px;
+    max-width: 1250px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.bt-booking-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.bt-booking-section,
+.bt-booking-summary {
+    background: #FFFFFF;
+    border: 1px solid #E5D9CD;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(48, 39, 34, 0.04);
+}
+
+.bt-booking-section h2,
+.bt-booking-summary h2 {
+    color: #654B3D;
+    font-family: Georgia, serif;
+    font-size: 1.55rem;
+    margin: 0 0 10px;
+}
+
+.bt-booking-section > p {
+    color: #75665C;
+    line-height: 1.7;
+}
+
+.bt-booking-service-group {
+    margin-top: 25px;
+}
+
+.bt-booking-service-group h3 {
+    color: #654B3D;
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+}
+
+.bt-booking-service-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #E8DED4;
+    border-radius: 8px;
+    background: #FDFBF9;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.bt-booking-service-option:hover {
+    border-color: #AA927E;
+    background: #F8F3EE;
+}
+
+.bt-booking-service-option:has(input:checked) {
+    border-color: #AA927E;
+    background: #F5F0E9;
+}
+
+.bt-booking-service-option input {
+    accent-color: #654B3D;
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.bt-booking-service-option span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.bt-booking-service-option strong {
+    color: #302722;
+    font-size: 0.96rem;
+}
+
+.bt-booking-service-option small {
+    color: #85766B;
+    font-size: 0.83rem;
+}
+
+.bt-booking-service-option b {
+    color: #654B3D;
+    white-space: nowrap;
+}
+
+.bt-booking-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.bt-booking-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bt-booking-field label {
+    color: #514238;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.bt-booking-field input,
+.bt-booking-field select,
+.bt-booking-field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #DCCFC2;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #302722;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.bt-booking-field input:focus,
+.bt-booking-field select:focus,
+.bt-booking-field textarea:focus {
+    outline: 2px solid #AA927E;
+    border-color: #AA927E;
+}
+
+.bt-booking-field-full {
+    grid-column: 1 / -1;
+}
+
+.bt-booking-note {
+    background: #F5F0E9;
+    border-left: 3px solid #AA927E;
+    padding: 14px 16px;
+    margin-top: 18px;
+    border-radius: 4px;
+    color: #65564C;
+    line-height: 1.7;
+    font-size: 0.9rem;
+}
+
+.bt-booking-times {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.bt-booking-time {
+    border: 1px solid #DCCFC2;
+    border-radius: 7px;
+    padding: 12px 8px;
+    background: #FFFFFF;
+    color: #654B3D;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.bt-booking-time:hover,
+.bt-booking-time.selected {
+    background: #654B3D;
+    border-color: #654B3D;
+    color: #FFFFFF;
+}
+
+.bt-booking-summary {
+    position: sticky;
+    top: 25px;
+}
+
+.bt-booking-summary p {
+    color: #75665C;
+    line-height: 1.6;
+}
+
+.bt-booking-summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #EEE6DE;
+    color: #65564C;
+}
+
+.bt-booking-summary-row strong {
+    color: #302722;
+    text-align: right;
+}
+
+.bt-booking-summary-total {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.bt-booking-summary-deposit {
+    background: #F5F0E9;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 18px;
+}
+
+.bt-booking-summary-deposit strong {
+    color: #654B3D;
+    font-size: 1.35rem;
+}
+
+.bt-booking-policy-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+    color: #65564C;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+.bt-booking-policy-check input {
+    margin-top: 5px;
+    accent-color: #654B3D;
+}
+
+.bt-booking-button {
+    display: inline-block;
+    width: 100%;
+    padding: 15px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 7px;
+    background: #654B3D;
+    color: #FFFFFF;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.bt-booking-button:hover {
+    background: #302722;
+}
+
+.bt-booking-policy details {
+    border-bottom: 1px solid #E8DED4;
+    padding: 15px 0;
+}
+
+.bt-booking-policy summary {
+    color: #654B3D;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.bt-booking-policy details p {
+    color: #75665C;
+    line-height: 1.8;
+    margin: 12px 0 0;
+}
+
+.bt-booking-payment {
+    background: #F5F0E9;
+    border-radius: 8px;
+    padding: 18px;
+    margin-top: 18px;
+    line-height: 1.8;
+}
+
+.bt-booking-payment strong {
+    color: #654B3D;
+}
+
+.bt-booking-contact a {
+    color: #654B3D;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.bt-booking-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(30, 24, 20, 0.65);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.bt-booking-modal.show {
+    display: flex;
+}
+
+.bt-booking-modal-content {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 35px;
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+.bt-booking-modal-content h2 {
+    color: #654B3D;
+    font-family: Georgia, serif;
+}
+
+.bt-booking-modal-content p {
+    color: #75665C;
+    line-height: 1.8;
+}
+
+.bt-booking-map {
+    width: 100%;
+    min-height: 300px;
+    border: 0;
+    border-radius: 8px;
+    margin-top: 18px;
+}
+
+@media (max-width: 850px) {
+    .bt-booking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bt-booking-summary {
+        position: static;
+    }
+}
+
+@media (max-width: 600px) {
+    .bt-new-booking {
+        padding: 40px 5%;
+    }
+
+    .bt-booking-section,
+    .bt-booking-summary {
+        padding: 20px;
+    }
+
+    .bt-booking-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .bt-booking-field-full {
+        grid-column: auto;
+    }
+
+    .bt-booking-service-option {
+        flex-wrap: wrap;
+    }
+}
+

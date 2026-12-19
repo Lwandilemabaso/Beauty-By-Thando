@@ -1,0 +1,785 @@
+
+@{
+    ViewData["Title"] = "Book an Appointment";
+}
+
+<section class="bt-new-booking">
+
+    <!-- INTRODUCTION -->
+    <header class="bt-booking-intro">
+        <p class="bt-eyebrow">BEAUTY BY THANDO</p>
+        <h1>Book Your Appointment</h1>
+        <p>
+            Your beauty appointment starts here.
+            Choose your services and let us take care of the details.
+        </p>
+    </header>
+
+    <div class="bt-booking-grid">
+
+        <main class="bt-booking-content">
+
+        
+              
+            
+            
+            <!-- STEP 2: DATE AND TIME -->
+            <section class="bt-booking-section">
+                <span class="bt-step">02</span>
+                <h2>Choose Your Date &amp; Time</h2>
+
+                <p class="bt-booking-description">
+                    Select a date to view available appointment times.
+                </p>
+
+                <label for="appointmentDate">Appointment Date</label>
+
+                <input type="date"
+                       id="appointmentDate"
+                       class="form-control" />
+
+                <p id="timeMessage" class="bt-booking-hint">
+                    Please select your services and appointment date first.
+                </p>
+
+                <h3>Available Appointment Times</h3>
+
+                <div id="availableTimes" class="bt-time-options">
+                    <p>Your available times will appear here.</p>
+                </div>
+
+                <p class="bt-booking-hint">
+                    Monday–Saturday: 09:00–18:00.
+                    Sunday: 09:00–13:00.
+                    Closed on South African public holidays.
+                </p>
+            </section>
+
+
+            <!-- STEP 3: PERSONAL DETAILS -->
+            <section class="bt-booking-section">
+                <span class="bt-step">03</span>
+                <h2>Your Personal Details</h2>
+
+                <p class="bt-booking-description">
+                    Please provide your details so we can contact you
+                    about your booking.
+                </p>
+
+                <form id="bookingForm">
+
+                    <div class="bt-booking-form-grid">
+
+                        <div>
+                            <label for="firstName">First Name</label>
+                            <input type="text"
+                                   id="firstName"
+                                   class="form-control"
+                                   placeholder="First name"
+                                   required />
+                        </div>
+
+                        <div>
+                            <label for="lastName">Surname</label>
+                            <input type="text"
+                                   id="lastName"
+                                   class="form-control"
+                                   placeholder="Surname"
+                                   required />
+                        </div>
+
+                        <div>
+                            <label for="phoneNumber">Contact Number</label>
+                            <input type="tel"
+                                   id="phoneNumber"
+                                   class="form-control"
+                                   placeholder="Your contact number"
+                                   required />
+                        </div>
+
+                        <div>
+                            <label for="emailAddress">Email Address</label>
+                            <input type="email"
+                                   id="emailAddress"
+                                   class="form-control"
+                                   placeholder="Your email address"
+                                   required />
+                        </div>
+
+                    </div>
+
+                    <div class="bt-policy-agreement">
+                        <label>
+                            <input type="checkbox"
+                                   id="policyAgreement"
+                                   required />
+
+                            I have read and agree to the
+                            <a href="#bookingPolicies">
+                                Beauty by Thando Booking Policy
+                            </a>.
+                        </label>
+                    </div>
+
+                </form>
+            </section>
+
+
+            <!-- STEP 4: LOCATION -->
+            <section class="bt-booking-section">
+                <span class="bt-step">04</span>
+                <h2>Visit Our Studio</h2>
+
+                <p class="bt-booking-description">
+                    All appointments take place at our studio.
+                    We do not offer mobile appointments.
+                </p>
+
+                <div class="bt-studio-address">
+                    <h3>Beauty by Thando – Lash &amp; Brow Studio</h3>
+                    <p>
+                        Sangro House,<br />
+                        417 Anton Lembede Street,<br />
+                        Durban, KwaZulu-Natal,<br />
+                        South Africa.
+                    </p>
+                </div>
+
+                <div class="bt-booking-map">
+                    <iframe
+                        src="https://www.google.com/maps?q=Sangro+House,+417+Anton+Lembede+Street,+Durban,+South+Africa&output=embed"
+                        width="100%"
+                        height="300"
+                        style="border:0;"
+                        loading="lazy"
+                        allowfullscreen
+                        title="Beauty by Thando studio location">
+                    </iframe>
+                </div>
+            </section>
+
+
+            <!-- STEP 5: POLICIES -->
+            <section class="bt-booking-section" id="bookingPolicies">
+                <span class="bt-step">05</span>
+                <h2>Booking Policy</h2>
+
+                <p class="bt-booking-description">
+                    Please read our policies carefully before booking.
+                </p>
+
+                <div class="bt-booking-policies">
+
+                    <details>
+                        <summary>Appointments Only</summary>
+                        <ul>
+                            <li>We do not accept walk-ins. All clients must have an appointment.</li>
+                            <li>No additional guests or extra people are permitted during appointments.</li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Lash Appointment Preparation</summary>
+                        <ul>
+                            <li>Clients booking lash services must arrive with clean lashes and without makeup or eye makeup.</li>
+                            <li>If you require both lash removal and a new lash set, you must book both services.</li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Deposits and Payment</summary>
+                        <ul>
+                            <li>A 50% non-refundable deposit is required to secure every booking.</li>
+                            <li>Payment and booking confirmation must be completed at least 48 hours before your appointment.</li>
+                            <li>Failure to complete payment and confirmation within this timeframe will result in cancellation.</li>
+                            <li>Deposits are strictly non-refundable.</li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Cancellations and Rescheduling</summary>
+                        <ul>
+                            <li>Cancellations and rescheduling requests must be made at least 24 hours before your appointment.</li>
+                            <li>Same-day cancellations are strictly not permitted.</li>
+                            <li>Deposits remain non-refundable.</li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Late Arrivals</summary>
+                        <ul>
+                            <li>Arrivals more than 10 minutes late will result in cancellation.</li>
+                            <li>Please arrive on time to avoid disappointment.</li>
+                        </ul>
+                    </details>
+
+                </div>
+
+                <p class="bt-policy-closing">
+                    These measures protect our time, ensure fairness
+                    and maintain availability for all clients.
+                    Thank you for your understanding and cooperation.
+                    We look forward to providing you with the best service.
+                </p>
+            </section>
+
+        </main>
+
+
+        <!-- BOOKING SUMMARY -->
+        <aside class="bt-booking-summary">
+
+            <p class="bt-eyebrow">YOUR APPOINTMENT</p>
+            <h2>Booking Summary</h2>
+
+<!-- CUSTOMER DETAILS SUMMARY -->
+<div class="bt-summary-group">
+    <span>Client Name</span>
+    <strong id="summaryClientName">Not entered</strong>
+</div>
+
+<div class="bt-summary-group">
+    <span>Contact Number</span>
+    <strong id="summaryClientPhone">Not entered</strong>
+</div>
+
+<div class="bt-summary-group">
+    <span>Email Address</span>
+    <strong id="summaryClientEmail">Not entered</strong>
+</div>
+            <div class="bt-summary-group">
+                <span>Selected Services</span>
+                <div id="summaryServices">
+                    No services selected
+                </div>
+            </div>
+
+            <div class="bt-summary-row">
+                <span>Total Duration</span>
+                <strong id="summaryDuration">-</strong>
+            </div>
+
+            <div class="bt-summary-row">
+                <span>Appointment Date</span>
+                <strong id="summaryDate">Not selected</strong>
+            </div>
+
+            <div class="bt-summary-row">
+                <span>Appointment Time</span>
+                <strong id="summaryTime">Not selected</strong>
+            </div>
+
+            <hr />
+
+            <div class="bt-summary-row">
+                <span>Total Service Price</span>
+                <strong id="summaryPrice">R0</strong>
+            </div>
+
+            <div class="bt-summary-row bt-deposit-highlight">
+                <span>50% Non-refundable Deposit</span>
+                <strong id="summaryDeposit">R0</strong>
+            </div>
+
+            <p class="bt-booking-hint">
+                The remaining balance is payable according to
+                the payment arrangements with Thando.
+            </p>
+
+            <button type="button"
+                    id="bookAppointment"
+                    class="bt-book-button"
+                    disabled>
+                Submit Booking Request
+            </button>
+
+            <p class="bt-booking-hint">
+                Submitting your request does not confirm your appointment.
+                Your deposit must be received and verified by Thando.
+            </p>
+
+            <hr />
+
+            <h3>Payment Instructions</h3>
+
+            <p>
+                A 50% deposit is required to secure your appointment.
+                Payments are made manually by EFT.
+            </p>
+
+            <div class="bt-payment-information">
+                <p><strong>Bank:</strong> FNB</p>
+                <p><strong>Account details:</strong> 10194084315</p>
+
+                <p>
+                    <strong>WhatsApp proof of payment:</strong><br />
+                    <a href="https://wa.me/27658453699" target="_blank">
+                        065 846 36999
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Email proof of payment:</strong><br />
+                    <a href="mailto:BeautybyThando.M@gmail.com">
+                        BeautybyThando.M@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <p class="bt-booking-hint">
+                Please include your full name and surname when
+                sending your proof of payment.
+            </p>
+
+        </aside>
+
+    </div>
+
+</section>
+
+
+<!-- BOOKING REQUEST POPUP -->
+<div id="bookingModal" class="bt-booking-modal" hidden>
+
+    <div class="bt-booking-modal-content">
+
+        <div class="bt-success-icon">✓</div>
+
+        <h2>Booking Request Received!</h2>
+
+        <p>
+            Thank you for choosing Beauty by Thando.
+            Your booking request has been prepared.
+        </p>
+
+        <div class="bt-pending-status">
+            Awaiting Deposit Verification
+        </div>
+
+        <p>
+            Your appointment is not confirmed until your
+            deposit has been received and verified by Thando.
+        </p>
+
+        <p>
+            Please send your proof of payment through
+            WhatsApp or email.
+        </p>
+
+        <button type="button"
+                id="closeBookingModal"
+                class="bt-book-button">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+// SERVICE INFORMATION
+const services = {
+
+    classic: { name: "Classic Set", category: "lash", price: 200, duration: 90 },
+    hybrid: { name: "Hybrid Set", category: "lash", price: 300, duration: 90 },
+    volume: { name: "Volume Set", category: "lash", price: 350, duration: 90 },
+    stacy: { name: "Stacy Set", category: "lash", price: 400, duration: 90 },
+    refill: { name: "Lash Refill", category: "lash", price: 150, duration: 90 },
+    removal: { name: "Lash Removal", category: "lash", price: 100, duration: 90 },
+
+    browWax: { name: "Brow Shape / Waxing", category: "brow", price: 180, duration: 60 },
+    browThread: { name: "Brow Shape / Threading", category: "brow", price: 180, duration: 60 },
+    browTint: { name: "Brow Tinting", category: "brow", price: 180, duration: 60 },
+    browLamination: { name: "Brow Lamination", category: "brow", price: 250, duration: 60 },
+    shapeTint: { name: "Brow Shape & Tint", category: "brow", price: 250, duration: 60 },
+    shapeLaminate: { name: "Brow Shape & Laminate", category: "brow", price: 300, duration: 60 }
+
+};
+
+
+// GET SELECTED SERVICE FROM HOMEPAGE
+const urlParams = new URLSearchParams(window.location.search);
+const serviceKey = urlParams.get("service");
+
+let selectedServices = [];
+
+if (serviceKey && services[serviceKey]) {
+    selectedServices = [services[serviceKey]];
+}
+
+// PAGE ELEMENTS
+const appointmentDate = document.getElementById("appointmentDate");
+const availableTimes = document.getElementById("availableTimes");
+const timeMessage = document.getElementById("timeMessage");
+const bookButton = document.getElementById("bookAppointment");
+const policyAgreement = document.getElementById("policyAgreement");
+
+let selectedTime = null;
+
+
+// GET LOCAL DATE
+function localDateString(date) {
+
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+}
+
+appointmentDate.min = localDateString(new Date());
+
+
+// FORMAT DURATION
+function formatDuration(minutes) {
+
+    const hours = Math.floor(minutes / 60);
+    const remainingMinutes = minutes % 60;
+
+    if (hours === 0) {
+        return remainingMinutes + " minutes";
+    }
+
+    if (remainingMinutes === 0) {
+        return hours + (hours === 1 ? " hour" : " hours");
+    }
+
+    return hours + (hours === 1 ? " hour " : " hours ") +
+           remainingMinutes + " minutes";
+}
+
+
+// GET SELECTED SERVICE FROM HOMEPAGE
+const urlParams = new URLSearchParams(window.location.search);
+const serviceKey = urlParams.get("service");
+
+let selectedServices = [];
+
+if (serviceKey && services[serviceKey]) {
+    selectedServices = [services[serviceKey]];
+}
+
+
+
+// UPDATE CUSTOMER DETAILS IN BOOKING SUMMARY
+function updateCustomerSummary() {
+
+    const firstName =
+        document.getElementById("firstName").value.trim();
+
+    const lastName =
+        document.getElementById("lastName").value.trim();
+
+    const phone =
+        document.getElementById("phoneNumber").value.trim();
+
+    const email =
+        document.getElementById("emailAddress").value.trim();
+
+    document.getElementById("summaryClientName").textContent =
+        (firstName + " " + lastName).trim() || "Not entered";
+
+    document.getElementById("summaryClientPhone").textContent =
+        phone || "Not entered";
+
+    document.getElementById("summaryClientEmail").textContent =
+        email || "Not entered";
+}
+
+    
+  
+// PUBLIC HOLIDAY CALCULATIONS
+function getEasterSunday(year) {
+
+    const a = year % 19;
+    const b = Math.floor(year / 100);
+    const c = year % 100;
+    const d = Math.floor(b / 4);
+    const e = b % 4;
+    const f = Math.floor((b + 8) / 25);
+    const g = Math.floor((b - f + 1) / 3);
+    const h = (19 * a + b - d - g + 15) % 30;
+    const i = Math.floor(c / 4);
+    const k = c % 4;
+    const l = (32 + 2 * e + 2 * i - h - k) % 7;
+    const m = Math.floor((a + 11 * h + 22 * l) / 451);
+
+    const month = Math.floor((h + l - 7 * m + 114) / 31);
+    const day = ((h + l - 7 * m + 114) % 31) + 1;
+
+    return new Date(Date.UTC(year, month - 1, day));
+}
+
+
+function getPublicHolidays(year) {
+
+    const holidays = new Set();
+
+    function addHoliday(date) {
+
+        const dateString =
+            `${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, "0")}-${String(date.getUTCDate()).padStart(2, "0")}`;
+
+        holidays.add(dateString);
+
+        // Monday is observed when a public holiday falls on Sunday.
+        if (date.getUTCDay() === 0) {
+
+            const monday = new Date(date);
+            monday.setUTCDate(monday.getUTCDate() + 1);
+
+            holidays.add(
+                `${monday.getUTCFullYear()}-${String(monday.getUTCMonth() + 1).padStart(2, "0")}-${String(monday.getUTCDate()).padStart(2, "0")}`
+            );
+        }
+    }
+
+    const fixedDates = [
+        [1, 1], [3, 21], [4, 27], [5, 1], [6, 16],
+        [8, 9], [9, 24], [12, 16], [12, 25], [12, 26]
+    ];
+
+    fixedDates.forEach(([month, day]) => {
+        addHoliday(new Date(Date.UTC(year, month - 1, day)));
+    });
+
+    const easter = getEasterSunday(year);
+
+    const goodFriday = new Date(easter);
+    goodFriday.setUTCDate(goodFriday.getUTCDate() - 2);
+    addHoliday(goodFriday);
+
+    const familyDay = new Date(easter);
+    familyDay.setUTCDate(familyDay.getUTCDate() + 1);
+    addHoliday(familyDay);
+
+    return holidays;
+}
+
+
+function isPublicHoliday(dateString) {
+
+    const year = Number(dateString.substring(0, 4));
+
+    return getPublicHolidays(year).has(dateString);
+
+}
+
+
+// UPDATE BOOK BUTTON
+function updateBookButton() {
+
+    const hasServices = selectedServices.length > 0;
+    const hasDate = appointmentDate.value !== "";
+    const hasTime = selectedTime !== null;
+
+    const hasFirstName =
+        document.getElementById("firstName").value.trim() !== "";
+
+    const hasLastName =
+        document.getElementById("lastName").value.trim() !== "";
+
+    const hasPhone =
+        document.getElementById("phoneNumber").value.trim() !== "";
+
+    const hasEmail =
+        document.getElementById("emailAddress").value.trim() !== "";
+
+    const hasPolicy = policyAgreement.checked;
+
+    bookButton.disabled = !(
+        hasServices &&
+        hasDate &&
+        hasTime &&
+        hasFirstName &&
+        hasLastName &&
+        hasPhone &&
+        hasEmail &&
+        hasPolicy
+    );
+
+}
+
+
+// GENERATE AVAILABLE TIMES
+function generateTimes() {
+
+    availableTimes.innerHTML = "";
+    selectedTime = null;
+
+    document.getElementById("summaryTime").textContent =
+        "Not selected";
+
+    document.getElementById("summaryDate").textContent =
+        appointmentDate.value
+            ? new Date(appointmentDate.value + "T12:00:00")
+                .toLocaleDateString("en-ZA")
+            : "Not selected";
+
+    if (selectedServices.length === 0 || !appointmentDate.value) {
+
+        timeMessage.textContent =
+            "Please select your services and appointment date first.";
+
+        availableTimes.innerHTML =
+            "<p>No appointment times to display yet.</p>";
+
+        updateBookButton();
+        return;
+    }
+
+    const dateString = appointmentDate.value;
+    const selectedDate = new Date(dateString + "T12:00:00");
+    const day = selectedDate.getDay();
+
+    // Sunday = 0, Monday = 1, etc.
+    if (isPublicHoliday(dateString)) {
+
+        timeMessage.textContent =
+            "The studio is closed on public holidays.";
+
+        availableTimes.innerHTML =
+            "<p>Please choose another date.</p>";
+
+        updateBookButton();
+        return;
+    }
+
+    const openingTime = 9 * 60;
+    const closingTime = day === 0 ? 13 * 60 : 18 * 60;
+
+    const totalDuration = selectedServices.reduce(
+        (total, service) => total + service.duration, 0
+    );
+
+    // Generate starts at intervals matching the combined booking duration.
+    const times = [];
+
+    for (
+        let start = openingTime;
+        start + totalDuration <= closingTime;
+        start += totalDuration
+    ) {
+
+        const hours = Math.floor(start / 60);
+        const minutes = start % 60;
+
+        const time =
+            String(hours).padStart(2, "0") + ":" +
+            String(minutes).padStart(2, "0");
+
+        const appointmentDateTime =
+            new Date(dateString + "T" + time + ":00");
+
+        if (appointmentDateTime > new Date()) {
+            times.push(time);
+        }
+    }
+
+    if (times.length === 0) {
+
+        timeMessage.textContent =
+            "No appointment times are available for your selected services on this date.";
+
+        availableTimes.innerHTML =
+            "<p>Please choose another date.</p>";
+
+        updateBookButton();
+        return;
+    }
+
+    timeMessage.textContent =
+        day === 0
+            ? "Sunday appointments: 09:00–13:00."
+            : "Monday–Saturday appointments: 09:00–18:00.";
+
+    times.forEach(time => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.textContent = time;
+        button.classList.add("bt-time-button");
+
+        button.addEventListener("click", function () {
+
+            availableTimes.querySelectorAll("button")
+                .forEach(item => item.classList.remove("selected"));
+
+            button.classList.add("selected");
+
+            selectedTime = time;
+
+            document.getElementById("summaryTime").textContent =
+                time;
+
+            updateBookButton();
+
+        });
+
+        availableTimes.appendChild(button);
+
+    });
+
+    updateBookButton();
+
+}
+
+
+
+
+// DATE SELECTION
+appointmentDate.addEventListener("change", generateTimes);
+
+
+// CUSTOMER DETAILS
+document.getElementById("bookingForm").addEventListener(
+    "input",
+    function () {
+        updateCustomerSummary();
+        updateBookButton();
+    }
+);
+
+policyAgreement.addEventListener("change", updateBookButton);
+
+
+// SUBMIT BOOKING REQUEST
+bookButton.addEventListener("click", function () {
+
+    const bookingForm = document.getElementById("bookingForm");
+
+    if (!bookingForm.reportValidity()) {
+        return;
+    }
+
+    if (
+        selectedServices.length === 0 ||
+        !appointmentDate.value ||
+        !selectedTime
+    ) {
+        return;
+    }
+
+    document.getElementById("bookingModal").hidden = false;
+
+});
+
+
+// CLOSE POPUP
+document.getElementById("closeBookingModal")
+    .addEventListener("click", function () {
+
+        document.getElementById("bookingModal").hidden = true;
+
+    });
+
+
+// INITIAL STATE
+updateSummary();
+updateCustomerSummary();
+
+</script>
+

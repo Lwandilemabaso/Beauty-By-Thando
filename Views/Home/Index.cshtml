@@ -1,0 +1,412 @@
+﻿
+@{
+    ViewData["Title"] = "Beauty by Thando";
+}
+
+
+
+<!-- INTRODUCTION -->
+<section class="bt-intro">
+    <p class="bt-eyebrow">WELCOME TO BEAUTY BY THANDO</p>
+
+    <h2>Your beauty, your style.</h2>
+
+    <p>
+        From beautifully defined brows to lashes that complete
+        your look, we offer treatments designed to make you feel
+        confident and beautiful.
+    </p>
+</section>
+
+
+<!-- LASH COLLECTION -->
+<section class="bt-service-section" id="lash-services">
+
+    <div class="bt-section-heading">
+        <p class="bt-eyebrow">THE LASH COLLECTION</p>
+        <h2>Find your perfect lash style.</h2>
+        <p>From natural definition to fuller, more dramatic looks.</p>
+    </div>
+
+    <div class="bt-service-grid">
+
+        <div class="bt-service-card">
+            <img src="/images/classic-set.jpg" alt="Classic lash set" />
+            <div class="bt-card-details">
+                <h3>Classic Set</h3>
+                <p>Natural, beautifully defined lashes.</p>
+                <strong>R200</strong>
+                <button onclick="openService('classic')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/hybrid-set.jpg" alt="Hybrid lash set" />
+            <div class="bt-card-details">
+                <h3>Hybrid Set</h3>
+                <p>A beautiful blend of classic and volume lashes.</p>
+                <strong>R300</strong>
+                <button onclick="openService('hybrid')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/volume-set.jpg" alt="Volume lash set" />
+            <div class="bt-card-details">
+                <h3>Volume Set</h3>
+                <p>Fuller, fluffier lashes with extra dimension.</p>
+                <strong>R350</strong>
+                <button onclick="openService('volume')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/stacy-set.jpg" alt="Stacy lash set" />
+            <div class="bt-card-details">
+                <h3>Stacy Set</h3>
+                <p>A stylish lash look with beautiful definition.</p>
+                <strong>R400</strong>
+                <button onclick="openService('stacy')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/lash-refill.jpg" alt="Lash refill" />
+            <div class="bt-card-details">
+                <h3>Lash Refill</h3>
+                <p>Refresh your lashes and maintain your look.</p>
+                <strong>R150</strong>
+                <button onclick="openService('refill')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/lash-removal.jpg" alt="Lash removal" />
+            <div class="bt-card-details">
+                <h3>Lash Removal</h3>
+                <p>Gentle removal of existing lash extensions.</p>
+                <strong>R100</strong>
+                <button onclick="openService('removal')">Explore Service</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BROW COLLECTION -->
+<section class="bt-service-section bt-brow-section" id="brow-services">
+
+    <div class="bt-section-heading">
+        <p class="bt-eyebrow">THE BROW COLLECTION</p>
+        <h2>Beautifully shaped, beautifully you.</h2>
+        <p>Give your brows the attention they deserve.</p>
+    </div>
+
+    <div class="bt-service-grid">
+
+        <div class="bt-service-card">
+            <img src="/images/brow-waxing.jpg" alt="Brow shaping and waxing" />
+            <div class="bt-card-details">
+                <h3>Brow Shape / Waxing</h3>
+                <p>Neatly shaped brows using waxing.</p>
+                <strong>R180</strong>
+                <button onclick="openService('browWax')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/brow-threading.jpg" alt="Brow threading" />
+            <div class="bt-card-details">
+                <h3>Brow Shape / Threading</h3>
+                <p>Precise brow shaping using threading.</p>
+                <strong>R180</strong>
+                <button onclick="openService('browThread')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/brow-tinting.jpg" alt="Brow tinting" />
+            <div class="bt-card-details">
+                <h3>Brow Tinting</h3>
+                <p>Add definition and colour to your brows.</p>
+                <strong>R180</strong>
+                <button onclick="openService('browTint')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/brow-lamination.jpg" alt="Brow lamination" />
+            <div class="bt-card-details">
+                <h3>Brow Lamination</h3>
+                <p>Create a fuller, brushed-up brow appearance.</p>
+                <strong>R250</strong>
+                <button onclick="openService('browLamination')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/brow-shape-tint.jpg" alt="Brow shape and tint" />
+            <div class="bt-card-details">
+                <h3>Brow Shape &amp; Tint</h3>
+                <p>Combine defined shaping with a beautiful tint.</p>
+                <strong>R250</strong>
+                <button onclick="openService('shapeTint')">Explore Service</button>
+            </div>
+        </div>
+
+        <div class="bt-service-card">
+            <img src="/images/brow-shape-laminate.jpg" alt="Brow shape and lamination" />
+            <div class="bt-card-details">
+                <h3>Brow Shape &amp; Laminate</h3>
+                <p>Beautifully shaped brows with a laminated finish.</p>
+                <strong>R300</strong>
+                <button onclick="openService('shapeLaminate')">Explore Service</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BOOKING SECTION -->
+<section class="bt-booking-banner">
+    <p class="bt-eyebrow">YOUR BEAUTY APPOINTMENT AWAITS</p>
+    <h2>Ready for your next beauty appointment?</h2>
+    <p>Choose your favourite service and book your appointment.</p>
+
+    <a href="#lash-services" class="bt-main-button">
+        Explore Services
+    </a>
+</section>
+
+
+<!-- SERVICE DETAILS POPUP -->
+<div id="serviceModal" class="service-modal" hidden>
+
+    <div class="service-modal-content">
+
+        <button type="button"
+                class="close-modal"
+                onclick="closeService()"
+                aria-label="Close popup">
+            &times;
+        </button>
+
+        <img id="modalImage" src="" alt="Selected beauty service" />
+
+        <div class="modal-details">
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="modal-info">
+                <div>
+                    <span>Appointment Duration</span>
+                    <strong id="modalDuration"></strong>
+                </div>
+
+                <div>
+                    <span>Service Price</span>
+                    <strong id="modalPrice"></strong>
+                </div>
+
+                <div>
+                    <span>50% Deposit Required</span>
+                    <strong id="modalDeposit"></strong>
+                </div>
+            </div>
+
+            <p class="booking-note">
+                Each appointment is for one person only.
+                Customers booking for two people must make
+                two separate bookings.
+            </p>
+
+            <button type="button"
+                    class="service-button"
+                    onclick="continueToBooking()">
+                Continue to Booking
+            </button>
+        </div>
+
+    </div>
+</div>
+
+
+@section Scripts {
+
+<script>
+
+    const services = {
+
+        classic: {
+            title: "Classic Set",
+            image: "/images/classic-set.jpg",
+            description: "Classic lash extensions create a natural and beautifully defined appearance by adding individual extensions to your natural lashes.",
+            duration: "1 Hour 30 minutes",
+            price: "R200",
+            deposit: "R100"
+        },
+
+        hybrid: {
+            title: "Hybrid Set",
+            image: "/images/hybrid-set.jpg",
+            description: "Hybrid lashes combine classic and volume techniques to create a textured, fuller appearance.",
+            duration: "1 Hour 30 minutes",
+            price: "R300",
+            deposit: "R150"
+        },
+
+        volume: {
+            title: "Volume Set",
+            image: "/images/volume-set.jpg",
+            description: "Volume lashes create a fuller, fluffier look using lightweight lash fans.",
+            duration: "1 Hour 30 minutes",
+            price: "R350",
+            deposit: "R175"
+        },
+
+        stacy: {
+            title: "Stacy Set",
+            image: "/images/stacy-set.jpg",
+            description: "A beautifully defined lash style designed to give your eyes a stylish finish.",
+            duration: "1 Hour 30 minutes",
+            price: "R400",
+            deposit: "R200"
+        },
+
+        refill: {
+            title: "Lash Refill",
+            image: "/images/lash-refill.jpg",
+            description: "A lash refill refreshes your existing extensions by replacing lashes that have naturally shed.",
+            duration: " 1 hour 30 minutes",
+            price: "R150",
+            deposit: "R75"
+        },
+
+        removal: {
+            title: "Lash Removal",
+            image: "/images/lash-removal.jpg",
+            description: "A gentle service to remove existing lash extensions.",
+            duration: "30 minutes",
+            price: "R100",
+            deposit: "R50"
+        },
+
+        browWax: {
+            title: "Brow Shape / Waxing",
+            image: "/images/brow-waxing.jpg",
+            description: "Have your brows neatly shaped using waxing to create a clean and defined appearance.",
+            duration: "1 hour",
+            price: "R180",
+            deposit: "R90"
+        },
+
+        browThread: {
+            title: "Brow Shape / Threading",
+            image: "/images/brow-threading.jpg",
+            description: "Threading carefully removes unwanted hair to give your eyebrows a neat and defined shape.",
+            duration: "1 hour",
+            price: "R180",
+            deposit: "R90"
+        },
+
+        browTint: {
+            title: "Brow Tinting",
+            image: "/images/brow-tinting.jpg",
+            description: "Brow tinting adds colour and definition to enhance the appearance of your natural eyebrows.",
+            duration: "1 hour",
+            price: "R180",
+            deposit: "R90"
+        },
+
+        browLamination: {
+            title: "Brow Lamination",
+            image: "/images/brow-lamination.jpg",
+            description: "Brow lamination helps create a fuller, brushed-up appearance by setting the brow hairs into shape.",
+            duration: "1 hour",
+            price: "R250",
+            deposit: "R125"
+        },
+
+        shapeTint: {
+            title: "Brow Shape & Tint",
+            image: "/images/brow-shape-tint.jpg",
+            description: "This treatment combines brow shaping and tinting for beautifully defined eyebrows.",
+            duration: "1 hour",
+            price: "R250",
+            deposit: "R125"
+        },
+
+        shapeLaminate: {
+            title: "Brow Shape & Laminate",
+            image: "/images/brow-shape-laminate.jpg",
+            description: "Combine precise brow shaping with lamination for a fuller and more defined brow appearance.",
+            duration: "1 hour",
+            price: "R300",
+            deposit: "R150"
+        }
+    };
+
+
+    let selectedService = null;
+
+
+    function openService(serviceName) {
+
+        const service = services[serviceName];
+
+        if (!service) {
+            return;
+        }
+
+        selectedService = serviceName;
+
+        document.getElementById("modalTitle").textContent = service.title;
+        document.getElementById("modalImage").src = service.image;
+        document.getElementById("modalDescription").textContent = service.description;
+        document.getElementById("modalDuration").textContent = service.duration;
+        document.getElementById("modalPrice").textContent = service.price;
+        document.getElementById("modalDeposit").textContent = service.deposit;
+
+        document.getElementById("serviceModal").hidden = false;
+    }
+
+
+    function closeService() {
+        document.getElementById("serviceModal").hidden = true;
+    }
+
+
+    function continueToBooking() {
+
+        if (!selectedService) {
+            return;
+        }
+
+        window.location.href =
+            "/Home/Booking?service=" + selectedService;
+    }
+
+
+    document.getElementById("serviceModal").addEventListener("click", function(event) {
+
+        if (event.target === this) {
+            closeService();
+        }
+
+    });
+
+
+    document.addEventListener("keydown", function(event) {
+
+        if (event.key === "Escape") {
+            closeService();
+        }
+
+    });
+
+</script>
+
+}
